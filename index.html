@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+</head>
+<body>
+    <h1>My Todo List</h1>
+
+    <!-- 1. The input area where we type new tasks -->
+    <div>
+        <input type="text" id="taskInput" placeholder="What needs to be done?">
+        <button id="addBtn">Add Task</button>
+    </div>
+
+    <!-- 2. The task counter -->
+    <p>Tasks remaining: <span id="taskCount">0</span></p>
+
+    <!-- 3. The empty list where Javascript will inject our tasks -->
+    <ol id="taskList">
+        <!-- Javascript will generate <li> elements in here later -->
+    </ol>
+
+    <script src="script.js"></script>
+</body>
+</html>
